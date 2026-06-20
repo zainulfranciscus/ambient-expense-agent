@@ -1,0 +1,11 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "simple_under_100",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "{\"amount\": 50.0, \"submitter\": \"alice@example.com\", \"category\": \"Meals\", \"description\": \"Lunch with client\", \"date\": \"2026-06-18\"}"}]
+      }
+    }
+  ]
+}
